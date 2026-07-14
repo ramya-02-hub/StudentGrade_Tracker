@@ -1,0 +1,68 @@
+[2026-07-10 21:53:22] Executing bootstrap tasks
+[2026-07-10 21:53:22] OpenJDK Runtime Environment 21.0.10+7-LTS
+[2026-07-10 21:53:22] Product org.eclipse.products.epp.package.java.2026-03
+[2026-07-10 21:53:22] Bundle org.eclipse.oomph.setup 1.34.0.v20251223-0956, build=1355, branch=94fd20cffa8656057edb41f7d6694741b8f879bd
+[2026-07-10 21:53:22] Bundle org.eclipse.oomph.setup.core 1.35.0.v20251106-1319, build=1355, branch=94fd20cffa8656057edb41f7d6694741b8f879bd
+[2026-07-10 21:53:22] Bundle org.eclipse.oomph.setup.p2 1.23.0.v20251008-0516, build=1355, branch=94fd20cffa8656057edb41f7d6694741b8f879bd
+[2026-07-10 21:53:22] Performing P2 Director (Eclipse IDE for Java Developers (2026-03) + JRE 26.0.1)
+[2026-07-10 21:53:22] Offline = false
+[2026-07-10 21:53:22] Mirrors = true
+[2026-07-10 21:53:22] Resolving 29 requirements from 4 repositories to C:\CodeAlpha_Student Grade Tracker\eclipse
+[2026-07-10 21:53:22] Requirement org.eclipse.equinox.p2.iu:org.eclipse.justj.openjdk.hotspot.jre.full.feature.group (filter=(|(&(osgi.arch=aarch64)(osgi.os=linux))(&(osgi.arch=aarch64)(osgi.os=macosx))(&(osgi.arch=ppc64le)(osgi.os=linux))(&(osgi.arch=riscv64)(osgi.os=linux))(&(osgi.arch=x86_64)(osgi.os=linux))(&(osgi.arch=x86_64)(osgi.os=macosx))(&(osgi.arch=x86_64)(osgi.os=win32))))
+[2026-07-10 21:53:22] Requirement org.eclipse.equinox.p2.iu:epp.package.java [4.39.0,5.0.0) (filter=(|(&(osgi.arch=aarch64)(osgi.os=linux)(osgi.ws=gtk))(&(osgi.arch=aarch64)(osgi.os=macosx)(osgi.ws=cocoa))(&(osgi.arch=aarch64)(osgi.os=win32)(osgi.ws=win32))(&(osgi.arch=riscv64)(osgi.os=linux)(osgi.ws=gtk))(&(osgi.arch=x86_64)(osgi.os=linux)(osgi.ws=gtk))(&(osgi.arch=x86_64)(osgi.os=macosx)(osgi.ws=cocoa))(&(osgi.arch=x86_64)(osgi.os=win32)(osgi.ws=win32))))
+[2026-07-10 21:53:22] Requirement org.eclipse.equinox.p2.iu:org.eclipse.platform.feature.group [4.39.0,5.0.0)
+[2026-07-10 21:53:22] Requirement org.eclipse.equinox.p2.iu:org.eclipse.rcp.feature.group [4.39.0,5.0.0)
+[2026-07-10 21:53:22] Requirement org.eclipse.equinox.p2.iu:org.eclipse.buildship.feature.group
+[2026-07-10 21:53:22] Requirement org.eclipse.equinox.p2.iu:org.eclipse.eclemma.feature.feature.group
+[2026-07-10 21:53:22] Requirement org.eclipse.equinox.p2.iu:org.eclipse.egit.feature.group
+[2026-07-10 21:53:22] Requirement org.eclipse.equinox.p2.iu:org.eclipse.epp.mpc.feature.group
+[2026-07-10 21:53:22] Requirement org.eclipse.equinox.p2.iu:org.eclipse.jdt.bcoview.feature.feature.group
+[2026-07-10 21:53:22] Requirement org.eclipse.equinox.p2.iu:org.eclipse.jdt.feature.group
+[2026-07-10 21:53:22] Requirement org.eclipse.equinox.p2.iu:org.eclipse.jgit.feature.group
+[2026-07-10 21:53:22] Requirement org.eclipse.equinox.p2.iu:org.eclipse.m2e.feature.feature.group
+[2026-07-10 21:53:22] Requirement org.eclipse.equinox.p2.iu:org.eclipse.m2e.lemminx.feature.feature.group
+[2026-07-10 21:53:22] Requirement org.eclipse.equinox.p2.iu:org.eclipse.m2e.logback.feature.feature.group
+[2026-07-10 21:53:22] Requirement org.eclipse.equinox.p2.iu:org.eclipse.mylyn.commons.activity.feature.feature.group
+[2026-07-10 21:53:22] Requirement org.eclipse.equinox.p2.iu:org.eclipse.mylyn.egit.feature.feature.group
+[2026-07-10 21:53:22] Requirement org.eclipse.equinox.p2.iu:org.eclipse.mylyn.git.feature.feature.group
+[2026-07-10 21:53:22] Requirement org.eclipse.equinox.p2.iu:org.eclipse.mylyn.github.feature.feature.group
+[2026-07-10 21:53:22] Requirement org.eclipse.equinox.p2.iu:org.eclipse.mylyn.ide.feature.feature.group
+[2026-07-10 21:53:22] Requirement org.eclipse.equinox.p2.iu:org.eclipse.mylyn.jdt.feature.feature.group
+[2026-07-10 21:53:22] Requirement org.eclipse.equinox.p2.iu:org.eclipse.mylyn.jenkins.feature.feature.group
+[2026-07-10 21:53:22] Requirement org.eclipse.equinox.p2.iu:org.eclipse.mylyn.reviews.feature.feature.group
+[2026-07-10 21:53:22] Requirement org.eclipse.equinox.p2.iu:org.eclipse.mylyn.wikitext.feature.feature.group
+[2026-07-10 21:53:22] Requirement org.eclipse.equinox.p2.iu:org.eclipse.terminal.feature.feature.group
+[2026-07-10 21:53:22] Requirement org.eclipse.equinox.p2.iu:org.eclipse.tips.feature.feature.group
+[2026-07-10 21:53:22] Requirement org.eclipse.equinox.p2.iu:org.eclipse.tm4e.feature.feature.group
+[2026-07-10 21:53:22] Requirement org.eclipse.equinox.p2.iu:org.eclipse.tm4e.language_pack.feature.feature.group
+[2026-07-10 21:53:22] Requirement org.eclipse.equinox.p2.iu:org.eclipse.wildwebdeveloper.xml.feature.feature.group
+[2026-07-10 21:53:22] Requirement org.eclipse.equinox.p2.iu:org.eclipse.oomph.setup.feature.group
+[2026-07-10 21:53:22] Repository https://download.eclipse.org/justj/jres/26/updates/release/latest
+[2026-07-10 21:53:22] Repository https://download.eclipse.org/technology/epp/packages/2026-03/202603051000
+[2026-07-10 21:53:22] Repository https://download.eclipse.org/releases/2026-03/202603111000
+[2026-07-10 21:53:22] Repository https://download.eclipse.org/oomph/updates/milestone/latest
+[2026-07-10 21:53:37] Calculating requirements and dependencies.
+[2026-07-10 21:53:39] Computing prerequisite plan
+[2026-07-10 21:53:53] Collecting 3 artifacts from https://download.eclipse.org/justj/jres/26/updates/release/latest
+[2026-07-10 21:53:57] Fetching 26.0.1&countryCode=in&timeZone=5&format=xml from https://www.eclipse.org/downloads/download.php?file=/justj/jres/26/updates/release/
+[2026-07-10 21:53:59] Fetching org.eclipse.justj.openjdk.hotspot.jre.full_26.0.1.v20260515-2027.jar from https://ftp.yz.yamagata-u.ac.jp/pub/eclipse/justj/jres/26/updates/release/26.0.1/plugins/ (21.64kB)
+[2026-07-10 21:53:59] Fetching org.eclipse.justj.openjdk.hotspot.jre.full_26.0.1.v20260515-2027.jar from https://ftp.jaist.ac.jp/pub/eclipse/justj/jres/26/updates/release/26.0.1/features/ (24.61kB)
+[2026-07-10 21:54:02] Fetching org.eclipse.justj.openjdk.hotspot.jre.full.win32.x86_64_26.0.1.v20260515-2027.jar from https://mirrors.nju.edu.cn/eclipse//justj/jres/26/updates/release/26.0.1/plugins/ (135.12MB)
+[2026-07-10 21:54:03] Fetching org.eclipse.justj.openjdk.hotspot.jre.full.win32.x86_64_26.0.1.v20260515-2027.jar from https://mirrors.nju.edu.cn/eclipse//justj/jres/26/updates/release/26.0.1/plugins/
+[2026-07-10 22:01:01] An error was detected while performing the engine operation and the changes are being rolled back. See the log for details.
+[2026-07-10 22:01:01] java.lang.IllegalStateException: Attempt to access stopped agent: org.eclipse.equinox.internal.p2.core.ProvisioningAgent@3b85bdcb
+  at org.eclipse.equinox.internal.p2.core.ProvisioningAgent.checkRunning(ProvisioningAgent.java:93)
+  at org.eclipse.equinox.internal.p2.core.ProvisioningAgent.getService(ProvisioningAgent.java:53)
+  at org.eclipse.equinox.internal.p2.engine.SimpleProfileRegistry.ignoreExistingProfile(SimpleProfileRegistry.java:336)
+  at org.eclipse.equinox.internal.p2.engine.SimpleProfileRegistry.internalGetProfile(SimpleProfileRegistry.java:287)
+  at org.eclipse.equinox.internal.p2.engine.SimpleProfileRegistry.getProfile(SimpleProfileRegistry.java:204)
+  at org.eclipse.oomph.p2.internal.core.AgentImpl.getCurrentProfile(AgentImpl.java:411)
+  at org.eclipse.oomph.setup.p2.impl.P2TaskImpl.perform(P2TaskImpl.java:953)
+  at org.eclipse.oomph.setup.internal.core.SetupTaskPerformer.doPerformNeededSetupTasks(SetupTaskPerformer.java:3876)
+  at org.eclipse.oomph.setup.internal.core.SetupTaskPerformer.performNeededSetupTasks(SetupTaskPerformer.java:3804)
+  at org.eclipse.oomph.setup.internal.core.SetupTaskPerformer.performTriggeredSetupTasks(SetupTaskPerformer.java:3785)
+  at org.eclipse.oomph.setup.internal.core.SetupTaskPerformer.perform(SetupTaskPerformer.java:3663)
+  at org.eclipse.oomph.setup.internal.installer.SimpleVariablePage.installPerform(SimpleVariablePage.java:1360)
+  at org.eclipse.oomph.setup.internal.installer.SimpleVariablePage$20.run(SimpleVariablePage.java:1167)
+
+[2026-07-10 22:01:01] 
